@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — UL Security</title>
+<meta name="description" content="Analyses, retours d'expérience et actualités de la cybersécurité par l'équipe UL Security.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="logo">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l8 3.5v6c0 5-3.4 8.6-8 10.5C7.4 20.1 4 16.5 4 11.5v-6L12 2Z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      UL Security
+    </a>
+    <button class="icon-btn burger" data-burger aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav class="main-nav" data-main-nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="equipe.html">Équipe</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="carrieres.html">Carrières</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Changer de thème"></button>
+      <a href="contact.html" class="btn btn-primary">Demander un devis</a>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero" style="border-bottom:none;">
+  <div class="container">
+    <span class="eyebrow">Blog</span>
+    <h1>Analyses et retours de terrain</h1>
+    <p>Les enseignements que nous tirons de nos audits, de nos tests d'intrusion et des incidents que nous traitons chaque mois.</p>
+  </div>
+</section>
+
+<section style="border-bottom:none;">
+  <div class="container">
+    <div class="grid-3">
+
+      <div class="card blog-card">
+        <div class="meta">12 juin 2026 — Menaces</div>
+        <h3>Rançongiciels : ce que révèlent nos 40 dernières interventions</h3>
+        <p class="excerpt">La majorité des compromissions récentes partagent un point d'entrée commun que peu d'entreprises surveillent encore.</p>
+        <div class="blog-more" id="post-1">
+          <p>Sur les quarante interventions menées par notre cellule de réponse à incident au premier semestre, plus de la moitié débutent par un accès distant mal sécurisé plutôt que par une pièce jointe piégée. Ce constat déplace la priorité : renforcer l'authentification des accès à distance réduit souvent plus le risque qu'une campagne de sensibilisation isolée. Nous détaillons dans cet article les cinq mesures les plus efficaces observées chez nos clients ayant traversé une tentative sans dommage.</p>
+        </div>
+        <button class="read-more-btn" data-target="#post-1">Lire la suite →</button>
+      </div>
+
+      <div class="card blog-card">
+        <div class="meta">28 mai 2026 — Conformité</div>
+        <h3>NIS2 : ce qui change concrètement pour les PME</h3>
+        <p class="excerpt">La directive européenne élargit son périmètre bien au-delà des grands opérateurs historiques.</p>
+        <div class="blog-more" id="post-2">
+          <p>Contrairement à une idée répandue, NIS2 ne concerne pas uniquement les grandes infrastructures critiques. De nombreuses PME sous-traitantes de secteurs sensibles se retrouvent désormais dans son périmètre, avec des obligations de notification d'incident sous 24 heures. Nous passons en revue les critères d'applicabilité et la démarche que nous recommandons pour s'y préparer sans mobiliser une équipe dédiée.</p>
+        </div>
+        <button class="read-more-btn" data-target="#post-2">Lire la suite →</button>
+      </div>
+
+      <div class="card blog-card">
+        <div class="meta">14 mai 2026 — Tests d'intrusion</div>
+        <h3>Pourquoi la majorité des failles critiques viennent de la configuration</h3>
+        <p class="excerpt">Sur nos derniers audits, les erreurs de configuration dépassent largement les vulnérabilités logicielles.</p>
+        <div class="blog-more" id="post-3">
+          <p>Un pare-feu mal segmenté, un compte de service disposant de droits excessifs, un stockage cloud laissé accessible publiquement : ces erreurs de configuration représentent, sur nos derniers audits, près de sept failles critiques sur dix. Elles sont aussi les plus simples à corriger, à condition de savoir où regarder. Nous partageons notre méthode de revue systématique.</p>
+        </div>
+        <button class="read-more-btn" data-target="#post-3">Lire la suite →</button>
+      </div>
+
+      <div class="card blog-card">
+        <div class="meta">2 mai 2026 — Sensibilisation</div>
+        <h3>Phishing : les nouveaux scénarios qui trompent même les équipes averties</h3>
+        <p class="excerpt">Les campagnes récentes exploitent des contextes professionnels précis plutôt que des messages génériques.</p>
+        <div class="blog-more" id="post-4">
+          <p>Les simulations que nous menons montrent une évolution nette : les messages génériques cèdent la place à des scénarios construits autour d'un contexte professionnel réel, souvent une facture attendue ou une relance de projet en cours. Le taux de clic augmente sensiblement dès que le message correspond à une attente légitime du collaborateur. Nous détaillons les indicateurs qui doivent alerter, même sur un message parfaitement crédible.</p>
+        </div>
+        <button class="read-more-btn" data-target="#post-4">Lire la suite →</button>
+      </div>
+
+      <div class="card blog-card">
+        <div class="meta">19 avril 2026 — Cloud</div>
+        <h3>Sécuriser un environnement cloud sans ralentir les équipes de développement</h3>
+        <p class="excerpt">La sécurité et la vélocité des équipes techniques ne sont pas nécessairement en opposition.</p>
+        <div class="blog-more" id="post-5">
+          <p>L'argument selon lequel la sécurité freine le développement reste courant, mais il ne résiste pas à l'observation : les équipes les plus rapides que nous accompagnons intègrent les contrôles de sécurité directement dans leur chaîne de déploiement, plutôt que de les ajouter après coup. Nous présentons trois pratiques simples à mettre en place sans réécrire vos pipelines existants.</p>
+        </div>
+        <button class="read-more-btn" data-target="#post-5">Lire la suite →</button>
+      </div>
+
+      <div class="card blog-card">
+        <div class="meta">3 avril 2026 — Réponse à incident</div>
+        <h3>Les quatre premières minutes après la détection d'une compromission</h3>
+        <p class="excerpt">Ce que fait notre cellule d'urgence avant même de comprendre l'origine de l'attaque.</p>
+        <div class="blog-more" id="post-6">
+          <p>Face à un incident en cours, la première décision n'est pas d'identifier l'attaquant mais de limiter sa portée : isolement réseau immédiat de la machine concernée, préservation de la mémoire vive pour l'analyse, et coupure des accès à privilèges élevés susceptibles d'être compromis. Ces trois réflexes, exécutés dans l'ordre, expliquent l'essentiel de l'écart de temps de confinement entre nos interventions et une gestion improvisée en interne.</p>
+        </div>
+        <button class="read-more-btn" data-target="#post-6">Lire la suite →</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo" style="margin-bottom:14px;">
+            <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 2l8 3.5v6c0 5-3.4 8.6-8 10.5C7.4 20.1 4 16.5 4 11.5v-6L12 2Z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg></span>
+            UL Security
+          </div>
+          <p>Cabinet de cybersécurité indépendant, basé à Cotonou et actif dans toute la région.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="carrieres.html">Carrières</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Entreprise</h4>
+          <ul>
+            <li><a href="equipe.html">Équipe</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html">Demander un devis</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Urgence sécurité</h4>
+          <ul>
+            <li>Ligne dédiée 24/24</li>
+            <li>+229 01 63 05 67 79</li>
+            <li>urgence@ul_security.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 UL Security Systems</span>
+        <span>Mentions légales — Politique de confidentialité</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="chat-launcher" data-chat-launcher aria-label="Ouvrir le chat">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <path d="M4 4h16v12H7l-3 3V4Z" />
+    </svg>
+  </button>
+  <div class="chat-panel" data-chat-panel>
+    <div class="chat-head"><span class="chat-dot"></span> Assistant UL Security</div>
+    <div class="chat-body">
+      <div class="msg bot">Bonjour, je suis l'assistant virtuel de UL Security. Comment puis-je vous aider ?</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" placeholder="Écrivez votre message…">
+      <button data-chat-send aria-label="Envoyer">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 20l18-8L3 4l0 6 12 2-12 2z" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

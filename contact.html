@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — UL Security</title>
+<meta name="description" content="Demandez un devis, posez vos questions ou contactez la cellule d'urgence de UL Security.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="logo">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l8 3.5v6c0 5-3.4 8.6-8 10.5C7.4 20.1 4 16.5 4 11.5v-6L12 2Z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      UL Security
+    </a>
+    <button class="icon-btn burger" data-burger aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav class="main-nav" data-main-nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="equipe.html">Équipe</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="carrieres.html">Carrières</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Changer de thème"></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero" style="border-bottom:none;">
+  <div class="container">
+    <span class="eyebrow">Contact</span>
+    <h1>Parlons de votre sécurité</h1>
+    <p>Décrivez votre contexte dans le formulaire ci-dessous, un expert revient vers vous sous 24 heures ouvrées. En cas d'incident en cours, appelez directement notre ligne d'urgence.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="grid-2" style="align-items:start;">
+      <div>
+        <div class="form-success" data-quote-success>Votre demande a bien été envoyée. Un expert UL Security vous recontacte sous 24 heures ouvrées.</div>
+        <form class="form-card" data-quote-form>
+          <div class="form-row">
+            <div class="field">
+              <label for="nom">Nom complet</label>
+              <input type="text" id="nom" required>
+            </div>
+            <div class="field">
+              <label for="entreprise">Entreprise</label>
+              <input type="text" id="entreprise" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="email">E-mail professionnel</label>
+              <input type="email" id="email" required>
+            </div>
+            <div class="field">
+              <label for="telephone">Téléphone</label>
+              <input type="tel" id="telephone">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="service">Service concerné</label>
+              <select id="service">
+                <option>Audit de sécurité</option>
+                <option>Test d'intrusion</option>
+                <option>SOC managé</option>
+                <option>Réponse à incident</option>
+                <option>Mise en conformité</option>
+                <option>Formation des équipes</option>
+                <option>Je ne sais pas encore</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="taille">Taille de l'entreprise</label>
+              <select id="taille">
+                <option>1 à 20 salariés</option>
+                <option>21 à 100 salariés</option>
+                <option>101 à 500 salariés</option>
+                <option>Plus de 500 salariés</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Décrivez votre besoin</label>
+            <textarea id="message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Envoyer ma demande de devis</button>
+          <p class="form-note">Vos informations ne sont utilisées que pour traiter votre demande et ne sont jamais transmises à des tiers.</p>
+        </form>
+      </div>
+
+      <div>
+        <div class="card" style="margin-bottom:24px;">
+          <h3>Nos coordonnées</h3>
+          <p style="margin-bottom:4px;">Siège social — Cotonou, Bénin</p>
+          <p style="margin-bottom:4px;">urgence@ul_security.com</p>
+          <p style="margin-bottom:0;">+229 01 63 05 67 79</p>
+        </div>
+        <div class="card">
+          <h3 style="color:var(--danger);">Ligne d'urgence — incident en cours</h3>
+          <p style="margin-bottom:4px;">Disponible 24 heures sur 24, 7 jours sur 7</p>
+          <p style="margin-bottom:0;">urgence@cerbere-secu.com — +229 01 63 05 67 79</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="border-bottom:none;">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Questions fréquentes</span>
+      <h2>Vous vous demandez peut-être…</h2>
+    </div>
+    <div>
+      <div class="faq-item">
+        <button class="faq-q">Combien de temps faut-il pour recevoir un devis ?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Un premier retour vous est envoyé sous 24 heures ouvrées après réception de votre demande. Un devis détaillé suit généralement dans les trois jours ouvrés, une fois votre contexte précisé lors d'un court échange.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Intervenez-vous en dehors de Cotonou ?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Oui. Nos équipes interviennent dans toute la région, en présentiel pour les audits physiques et à distance pour la majorité de nos services de surveillance et de conseil.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Un test d'intrusion peut-il perturber notre activité ?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Le périmètre et les créneaux d'intervention sont toujours définis avec vous en amont. Nous privilégions des fenêtres à faible impact et pouvons interrompre un test à tout moment si vous le demandez.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Que se passe-t-il si vous détectez une faille critique en pleine mission ?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Toute faille critique vous est signalée immédiatement, sans attendre la fin de la mission ni la remise du rapport final, afin que vous puissiez la corriger sans délai.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Proposez-vous des contrats sans engagement de durée ?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Certains services, comme les audits ponctuels ou les tests d'intrusion, se commandent à l'unité. Le SOC managé et la réponse à incident sont proposés sous forme d'abonnement, avec des durées adaptées à votre budget.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo" style="margin-bottom:14px;">
+            <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 2l8 3.5v6c0 5-3.4 8.6-8 10.5C7.4 20.1 4 16.5 4 11.5v-6L12 2Z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg></span>
+            UL Security
+          </div>
+          <p>Cabinet de cybersécurité indépendant, basé à Cotonou et actif dans toute la région.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="carrieres.html">Carrières</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Entreprise</h4>
+          <ul>
+            <li><a href="equipe.html">Équipe</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html">Demander un devis</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Urgence sécurité</h4>
+          <ul>
+            <li>Ligne dédiée 24/24</li>
+            <li>+229 01 63 05 67 79</li>
+            <li>urgence@ul_security.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 UL Security Systems</span>
+        <span>Mentions légales — Politique de confidentialité</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="chat-launcher" data-chat-launcher aria-label="Ouvrir le chat">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <path d="M4 4h16v12H7l-3 3V4Z" />
+    </svg>
+  </button>
+  <div class="chat-panel" data-chat-panel>
+    <div class="chat-head"><span class="chat-dot"></span> Assistant UL Security</div>
+    <div class="chat-body">
+      <div class="msg bot">Bonjour, je suis l'assistant virtuel de UL Security. Comment puis-je vous aider ?</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" placeholder="Écrivez votre message…">
+      <button data-chat-send aria-label="Envoyer">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 20l18-8L3 4l0 6 12 2-12 2z" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
